@@ -165,8 +165,8 @@ class IslandOverlayService : Service() {
         val box = island ?: return
         box.removeAllViews()
         val meta = media?.metadata
-        val song = meta?.getString(MediaMetadata.METADATA_TITLE).orEmpty()
-        val artist = meta?.getString(MediaMetadata.METADATA_ARTIST).orEmpty()
+        val song = meta?.getString(MediaMetadata.METADATA_KEY_TITLE).orEmpty()
+        val artist = meta?.getString(MediaMetadata.METADATA_KEY_ARTIST).orEmpty()
         if (!expanded) {
             val row = LinearLayout(this).apply { gravity = Gravity.CENTER; orientation = LinearLayout.HORIZONTAL }
             val cover = ImageView(this).apply {
